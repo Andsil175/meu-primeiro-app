@@ -1,0 +1,37 @@
+.contador-container{
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.1);
+}
+.contador-valor {
+    font-size: 4em;
+    margin: 20px 0;
+    color: #007bff;
+}
+.contador-botoes button {
+    font-size: 1em;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #007bff;
+    transition: background-color 0.2s;
+}
+.contador-botoes button:hover{
+    background-color: #0056b3;
+}
+.contador-botoes button:last-child{
+    background-color: red;
+}
+.contador-botoes button:last-child:hover{
+    background-color: red;
+}

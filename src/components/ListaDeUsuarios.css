@@ -1,0 +1,17 @@
+.lista-usuarios-container {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+}
+.lista-usuarios-container ul {
+  list-style: none;
+  padding: 0;
+}
+.lista-usuarios-container li {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 4px;
+}

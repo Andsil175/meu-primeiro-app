@@ -1,0 +1,28 @@
+.lista-tarefas-container {
+    font-family: sans-serif;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.lista-tarefas-container button {
+    margin-bottom: 20px;
+    padding: 8px;
+    font-size: 1em;
+    cursor: pointer;
+}
+.lista-tarefas-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-tarefas-container li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.lista-tarefas-container li.concluida {
+    text-decoration: line-through;
+    color: #888;
+}
